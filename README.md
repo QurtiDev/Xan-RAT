@@ -63,18 +63,7 @@ Contributions are welcome, especially in the following areas:
 
 
 
-### Capabilities & New Ideas we're planning to add + contributions are also appreciated
 
-Updated decryptor logic, proper bypasses
-
-More targets to take
-VPN details
-Game app details
-API keys
-etc
-
-
-Stealthier persistence mechanisms
 
 
 ### To Build & Setup
